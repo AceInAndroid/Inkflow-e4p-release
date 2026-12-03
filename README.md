@@ -19,6 +19,7 @@
 | **Inkflow OS 固件** | **`v3.0.1`** | Metalio E-INK4 Plus（ESP32-S31 · 16 MB Flash · 4.7 英寸 684×1216） | [firmware-v3.0.1](https://github.com/AceInAndroid/Inkflow-e4p-release/releases/tag/firmware-v3.0.1) |
 | **Inkflow 伴侣 App（Android）** | **`v1.0.0`** | Android 10 及以上（arm64 / armeabi-v7a） | [companion-v1.0.0](https://github.com/AceInAndroid/Inkflow-e4p-release/releases/tag/companion-v1.0.0) |
 | **Inkflow 伴侣 App（iOS）** | 即将开放 | iPhone / iPad（TestFlight / App Store 筹备中） | [查看进度](https://inkflow.zhangbing.tech/companion) |
+| **中英文离线词典合集** | **`v1.0.0`** | 中文（轻/普/全）+ 英汉（轻/普/全）+ 常用英英（共 7 本 `MGDICT v1`） | [dictionaries-v1.0.0](https://github.com/AceInAndroid/Inkflow-e4p-release/releases/tag/dictionaries-v1.0.0) |
 
 ---
 
