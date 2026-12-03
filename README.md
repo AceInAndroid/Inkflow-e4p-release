@@ -55,6 +55,10 @@
 
 - [快速上手与网页刷机](docs/FLASHING.md)
 - [伴侣 App 使用与五通道指南](docs/COMPANION.md)
+- [排版主题与 INKT1 分享码](docs/TYPO_THEMES.md)
+- [书摘金句、阅读手账与 AI 助手](docs/NOTES_AND_AI.md)
+- [离线词典与多通道传书](docs/DICT_AND_TRANSFER.md)
+- [常见问题 FAQ](docs/FAQ.md)
 - [完整 Wiki 知识库](https://github.com/AceInAndroid/Inkflow-e4p-release/wiki)
 - [第三方组件许可声明](https://inkflow.zhangbing.tech/notices)
 
