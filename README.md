@@ -26,7 +26,7 @@
 ## 核心特性速览
 
 ### Inkflow OS 墨水屏固件（v3.0.1）
-- **纯粹阅读无打扰**：无广告、无信息流、无天气杂讯，固定 `阅读 / 书架 / 笔记 / 我` 四底栏，抬手即续读。
+- **纯粹阅读无打扰**：无广告、无信息流、无天气杂讯，固定 `阅读 / 书架 / 应用 / 我` 四底栏，新增 **Lua 5.4 小程序中心与云端商店** 及 **原生 MCP AI 访问接口**，抬手即续读。
 - **排版与主题**：8 款内置排版预设（标准默认 / 纸书精排 / 杂志现代 / 紧排高效 / 舒展护眼 / 手账笔记 / 古典竖排 / 极简纯文）+ 8 槽自定义主题 + 16 项精细参数 + `INKT1` 二维码/短码分享。
 - **多风格书架与多格式**：原生解析 `EPUB`（含 WebP 与漫画精刷）、`TXT`、`MOBI`、`AZW3 (KF8)`；支持 3/4 列网格、4 款书架样式（默认 / 极简 / 拟物书架 / 纸页）、列表、卷边便签本及首页扇页迷你书库。
 - **摘抄、金句重温与知识中枢**：Tab 2「笔记」四签中枢（书摘 / 生词 / 词典 / 手账）、全屏纸感「金句重温卡片」（盲看感悟、跳回原文）、离线中英词典、生词闪卡与 Markdown / Anki 导出。
@@ -46,9 +46,9 @@
 下载完成后建议核对校验值（Windows PowerShell 使用 `Get-FileHash <文件名> -Algorithm SHA256`，macOS / Linux 使用 `shasum -a 256 <文件名>`）：
 
 - `inkflow-companion-1.0.0.apk`：`e82407b92356e32e46523ec6e03cba3bee1f7c4babfb9a1b04e0c155cf01dafe`
-- `inkflow-e4p-update-3.0.1.bin`：`64bfb5ed4fd4f1f514e78c9584a49b2a3e5d3a429ff834c19f73741e7002e507`
-- `inkflow-e4p-3.0.1-full.bin`：`1e457e52aafe16b042d445e32d66c6fa3d63c8bc5eb890f87f71cf8009053f87`
-- `inkflow-e4p-3.0.1-usb.zip`：`7aa0aa6ac0514ac161fa9178b842390a2a910555a94cb3822ea7ed0d3402ec2b`
+- `inkflow-e4p-update-3.0.1.bin`：`5afa86e51f9488147a71fe4a9edc755241b97e09d1f091a541645841a4ce3daa`
+- `inkflow-e4p-3.0.1-full.bin`：`d607ab0a6585283787146f25b40091f2793bdab3189a2dc89105daad4f207be6`
+- `inkflow-e4p-3.0.1-usb.zip`：`d7ba6cf9fa25deac47399baab0b2b6dd6a137c77215fe7c623d86f96d6937044`
 
 ---
 
